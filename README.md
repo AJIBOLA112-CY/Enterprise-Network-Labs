@@ -1,4 +1,15 @@
-# Enterprise Network Design and Implementation Using Cisco Packet Tracer
+# Enterprise Network Labs
+
+A collection of Cisco Packet Tracer projects documenting enterprise network design, configuration, verification, and troubleshooting.
+
+## Lab Directory
+
+| Lab | Project | Documentation | Packet Tracer File |
+|---|---|---|---|
+| **Lab 1** | Single-site multi-VLAN enterprise network | [Read Lab 1](README.md) | [Open Lab 1 project](Packet-Tracer/Enterprise-Network-Labs-Final.pkt) |
+| **Lab 2** | Multi-site enterprise network with HQ and Branch | [Read Lab 2](Documentation/Lab-2-Multi-Site-Enterprise-Network.md) | [Open Lab 2 project](Packet-Tracer/Enterprise-Network-Labs-two.pkt) |
+
+---
 
 ## Project Overview
 
