@@ -8,6 +8,10 @@ The implementation focuses on Layer 2 redundancy, VLAN segmentation, inter-VLAN 
 
 ## Topology
 
+![Lab 2 Multi-Site Enterprise Network Topology](Screenshot%20(1044).png)
+
+*Figure 1: Packet Tracer logical topology showing the HQ and Branch sites, dual WAN links, HQ EtherChannel links, access switches, and end-user PCs.*
+
 ### Head Office
 - HQ-Router (Cisco 2911)
 - HQ-SW1 and HQ-SW2 (Cisco 2960)
@@ -244,4 +248,3 @@ This lab demonstrates that different redundancy mechanisms solve different probl
 - EtherChannel combines multiple physical switch links into one logical link and can maintain connectivity when one member link fails.
 - STP prevents Layer 2 loops and controls which redundant paths forward.
 - OSPF exchanges routes between routers and can provide alternate Layer 3 paths when routing metrics and failure behaviour are configured and tested.
-
